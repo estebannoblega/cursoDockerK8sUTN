@@ -1,0 +1,6 @@
+/logs
+/config
+01-K8S-Deployment.yaml
+02-k8s-Service.yaml
+docker-compose.yaml
+Dockerfile

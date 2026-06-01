@@ -1,0 +1,13 @@
+{
+    "nombre": "Esteban Noblega",
+    "perfil": "Administrador de redes e infraestructura",
+    "tecnologias": [
+      "Linux",
+      "MikroTik",
+      "Docker",
+      "Nginx Reverse Proxy",
+      "Proxmox",
+      "Ceph"
+    ],
+    "sitio": "https://lab.enoblega.com"
+  }
