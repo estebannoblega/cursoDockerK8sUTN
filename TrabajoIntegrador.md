@@ -12,7 +12,7 @@ COPY nginx.conf /etc/nginx/nginx.conf
 EXPOSE 80
 ~~~
 #### Explicación Dockerfile
-Utilizo la imagen oficial de nginx:alpine como base. Posteriormente copio los archivos JSON que serán servidos a través de la API y el archivo de configuración de NGINX. Por último se documenta que la aplicación escucha en el puerto 80 del contenedor.
+Utilizo la imagen oficial de nginx:alpine como base. Posteriormente copio los archivos JSON (ver anexo) que serán servidos a través de la API y el archivo de configuración de NGINX. Por último se documenta que la aplicación escucha en el puerto 80 del contenedor.
 
 ### Dockercompose
 ~~~yaml
@@ -76,8 +76,6 @@ La aplicación se ejecuta mediante un Deployment configurado con 3 réplicas, po
 http://mi-api-service
 ~~~
 
-
-http://mi-api-service
 ## 3. Prueba práctica
 La aplicación utiliza NGINX como servidor web para servir información en formato JSON a través de endpoints HTTP. Si bien no existe lógica de negocio ni procesamiento dinámico, el servicio puede consumirse como una API REST simple para obtener información de mi perfil profesional y una breve presentación. Los endpoint disponibles son los siguientes:
 ## EndPoint 1:
@@ -88,7 +86,7 @@ GET /cv
 ### Salida esperada:
 ```json
 {
-  "nombre": "Esteban Noblega",
+  "nombre": "Esteban Nóblega",
   "perfil": "Administrador de redes e infraestructura",
   ...
 }
